@@ -1,0 +1,14 @@
+name: Publish to Acode
+on:
+  workflow_dispatch:
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: Acode-Foundation/publish-plugin@v1
+        with:
+          api-key: ${{ secrets.ACODE_API_KEY }}
+          zip: CNT-Machine-Acode.zip
+          create-if-missing: true
+          changelogs: v0.1.0 first release. Adds .cnt and .result file support for CNT Machine.

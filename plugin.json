@@ -1,0 +1,17 @@
+{
+  "id": "vasu.cnt-machine",
+  "name": "CNT Machine",
+  "version": "0.1.0",
+  "main": "main.js",
+  "readme": "readme.md",
+  "icon": "icon.png",
+  "minVersionCode": 290,
+  "price": 0,
+  "license": "MIT",
+  "keywords": ["cnt", "result", "convert", "cnt-machine"],
+  "author": {
+    "name": "Gudiyada Vasu",
+    "github": "vasu-h10"
+  },
+  "repository": "https://github.com/vasu-h10/acode-cnt-machine"
+}
