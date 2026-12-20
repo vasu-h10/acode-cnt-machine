@@ -1,4 +1,4 @@
-const PLUGIN_ID = "vasu.cnt-machine";
+const PLUGIN_ID = "vasu.cnt_machine";
 
 class CntPlugin {
   async init() {
