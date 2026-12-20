@@ -6,9 +6,8 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - uses: Acode-Foundation/publish-plugin@v1
-        with:
-          api-key: ${{ secrets.ACODE_API_KEY }}
-          zip: CNT-Machine-Acode.zip
-          create-if-missing: true
-          changelogs: v0.1.0 first release. Adds .cnt and .result file support for CNT Machine.
+      - name: Submit plugin
+        env:
+          ACODE_API_KEY: ${{ secrets.ACODE_API_KEY }}
+        run: |
+          curl --fail-with-body -X POST https://acode.app/api/plugin -H "Authorization: Bearer $ACODE_API_KEY" -F "plugin=@CNT-Machine-Acode.zip" --form-string "changelogs=v0.1.0 first release. Adds .cnt and .result file support for CNT Machine."
