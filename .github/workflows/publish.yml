@@ -10,4 +10,4 @@ jobs:
         env:
           ACODE_API_KEY: ${{ secrets.ACODE_API_KEY }}
         run: |
-          curl --fail-with-body -X POST https://acode.app/api/plugin -H "Authorization: Bearer $ACODE_API_KEY" -F "plugin=@CNT-Machine-Acode.zip" --form-string "changelogs=v0.1.1 convert inside Acode with CNT Convert command."
+          curl --fail-with-body -X PUT https://acode.app/api/plugin -H "Authorization: Bearer $ACODE_API_KEY" -F "plugin=@CNT-Machine-Acode.zip" --form-string "changelogs=v0.1.1 convert inside Acode with CNT Convert command."
