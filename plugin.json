@@ -1,7 +1,7 @@
 {
   "id": "vasu.cnt_machine",
   "name": "CNT Machine",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "main": "main.js",
   "readme": "readme.md",
   "icon": "icon.png",
